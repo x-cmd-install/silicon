@@ -14,24 +14,24 @@ x install silicon
 
 ## Code insight
 
-Total: **2,233** lines of code across **17** files in the top 5 languages.
+Total: **4,504** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 2,132 | 64 | 329 | 12 |
-| Toml | 60 | 2 | 9 | 1 |
+| Rust | 4,400 | 121 | 464 | 20 |
+| Toml | 63 | 1 | 10 | 1 |
 | Sh | 41 | 4 | 11 | 2 |
-| Markdown | 0 | 80 | 52 | 2 |
+| Markdown | 0 | 169 | 74 | 3 |
 
 ## OpenSSF Scorecard
 
-Overall score: **2.9 / 10**
+Overall score: **4.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 12/30 approved changesets -- score normalized to 4
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Code-Review** (1/10) — Found 4/30 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -40,27 +40,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.5.3` (2024-09-26)
-- **Last commit**: 2026-12-31
+- **Latest**: `v0.6.0` (2026-12-31)
+- **Last commit**: 2027-01-01
+- **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 3,595 · **Forks**: 98 · **Open issues**: 94 · **Contributors**: 29
+- **Stars**: 3,597 · **Forks**: 98 · **Open issues**: 95 · **Contributors**: 29
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 101 · **Open PRs**: 14 · **Closed issues**: 66 · **Open issues**: 28 · **Commits**: 251
+- **Releases**: 15 · **Merged PRs**: 114 · **Open PRs**: 3 · **Closed issues**: 93 · **Open issues**: 2 · **Commits**: 264
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 4 | 2 | 0 | 0 | 10 |
-| last60d | 2026-11-01 | 0 | 4 | 2 | 0 | 0 | 10 |
-| 90d | 2026-10-02 | 0 | 4 | 2 | 0 | 0 | 10 |
-| last180d | 2026-07-04 | 0 | 4 | 2 | 2 | 0 | 10 |
-| 360d | 2026-01-05 | 0 | 4 | 3 | 2 | 0 | 10 |
-| last720d | 2025-01-10 | 0 | 5 | 5 | 4 | 5 | 10 |
+| 30d | 2026-12-02 | 1 | 17 | 1 | 1 | 0 | 23 |
+| last60d | 2026-11-02 | 1 | 17 | 1 | 1 | 0 | 23 |
+| 90d | 2026-10-03 | 1 | 17 | 1 | 1 | 0 | 23 |
+| last180d | 2026-07-05 | 1 | 17 | 1 | 3 | 0 | 23 |
+| 360d | 2026-01-06 | 1 | 17 | 2 | 3 | 0 | 23 |
+| last720d | 2025-01-11 | 1 | 18 | 3 | 9 | 1 | 23 |
+
+## Release assets
+
+| Asset | Size | Target |
+|-------|-----:|--------|
+| [silicon-v0.6.0-aarch64-apple-darwin.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-apple-darwin.tar.gz) | 4.5 MiB | `native/darwin/arm64` |
+| [silicon-v0.6.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-unknown-linux-gnu.tar.gz) | 4.9 MiB | `native/linux/arm64/glibc` |
+| [silicon-v0.6.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-unknown-linux-musl.tar.gz) | 5.0 MiB | `native/linux/arm64/musl` |
+| [silicon-v0.6.0-x86_64-apple-darwin.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/x64` |
+| [silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz) | 4.2 MiB | `native/win/x64` |
+| [silicon-v0.6.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-unknown-linux-gnu.tar.gz) | 5.1 MiB | `native/linux/x64/glibc` |
+| [silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz) | 5.3 MiB | `native/linux/x64/musl` |
 
 ## Improve this data
 
@@ -71,4 +84,4 @@ Install metadata for silicon lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:01:32Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T06:33:54Z._
