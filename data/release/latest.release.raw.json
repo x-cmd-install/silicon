@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4707538,
       "digest": "sha256:160004eb6b13764ef1f19e62d97e7987ebf9cdb0d47151f417fbb1b6a720dd30",
-      "download_count": 9,
+      "download_count": 12,
       "created_at": "2026-12-31T08:17:13Z",
       "updated_at": "2026-12-31T08:17:14Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-apple-darwin.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 5179224,
       "digest": "sha256:274de6e99c3eff6dc15157d0e3f083ebd07fd99b574f9e89e018ba9f105fd06c",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-31T08:17:13Z",
       "updated_at": "2026-12-31T08:17:20Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 4975772,
       "digest": "sha256:a2d6809352e479130bf8ec49771aaa0f870888b36000f83e93f498d84b01d5e7",
-      "download_count": 11,
+      "download_count": 13,
       "created_at": "2026-12-31T08:17:13Z",
       "updated_at": "2026-12-31T08:17:21Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-apple-darwin.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 4432147,
       "digest": "sha256:ddba04b5ad80a74c80b9dcadb813dc2799749dbb53712f3863097cba2b8de8e3",
-      "download_count": 52,
+      "download_count": 76,
       "created_at": "2026-12-31T08:17:13Z",
       "updated_at": "2026-12-31T08:17:14Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 5359798,
       "digest": "sha256:5b2af7de53e62f2c90c5896cf234b55067bdec80d8fe54e4adde7ea08f776d85",
-      "download_count": 18,
+      "download_count": 21,
       "created_at": "2026-12-31T08:17:13Z",
       "updated_at": "2026-12-31T08:17:14Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 5554274,
       "digest": "sha256:fbc28cb02c69b67d72391ce26815e9d76eb4502d7b923e7b160e6d38cbe01a93",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-31T08:28:04Z",
       "updated_at": "2026-12-31T08:28:07Z",
       "browser_download_url": "https://github.com/Aloxaf/silicon/releases/download/v0.6.0/silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz"

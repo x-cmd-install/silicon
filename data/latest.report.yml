@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.6.0"
   latestRelease: "v0.6.0"
   latestPrerelease: "v0.5.0"
-  collectedAt: 2027-01-01T06:33:46Z
+  collectedAt: 2027-01-02T06:00:10Z
 timeline:
   created: 2019-07-07
   lastCommit: 2027-01-01
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 3597
   watcher: 14
-  fork: 98
+  fork: 99
   release: 15
   contributor: 29
-  pullRequest: 203
+  pullRequest: 204
   issue: 95
 language:
   Rust: 169358
@@ -28,63 +28,63 @@ language:
 totalBytes: 171011
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
     mergedPR: 17
-    openPR: 1
+    openPR: 2
     closedIssue: 1
     openIssue: 0
     commit: 23
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
     mergedPR: 17
-    openPR: 1
+    openPR: 2
     closedIssue: 1
     openIssue: 0
     commit: 23
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 1
     mergedPR: 17
-    openPR: 1
+    openPR: 2
     closedIssue: 1
     openIssue: 0
     commit: 23
   last180d:
-    since: 2026-07-05
-    release: 1
-    mergedPR: 17
-    openPR: 1
-    closedIssue: 3
-    openIssue: 0
-    commit: 23
-  last360d:
-    since: 2026-01-06
+    since: 2026-07-06
     release: 1
     mergedPR: 17
     openPR: 2
     closedIssue: 3
     openIssue: 0
     commit: 23
+  last360d:
+    since: 2026-01-07
+    release: 1
+    mergedPR: 17
+    openPR: 3
+    closedIssue: 3
+    openIssue: 0
+    commit: 23
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 1
     mergedPR: 18
-    openPR: 3
+    openPR: 4
     closedIssue: 9
     openIssue: 1
     commit: 23
 total:
   release: 15
   mergedPR: 114
-  openPR: 3
+  openPR: 4
   closedIssue: 93
   openIssue: 2
   commit: 264
 ---
 path: /home/runner/.x-repo/github.com/Aloxaf/silicon
-collectedAt: 2027-01-01T06:33:48Z
+collectedAt: 2027-01-02T06:00:11Z
 loc:
   Rust:
     code: 4400
@@ -213,4 +213,4 @@ checks:
     reason: 'internal error: internal error: Client.Checks.ListCheckRunsForRef: error during graphqlHandler.setupCheckRuns: Although you appear to have the correct authorization credentials, the `cursor` organization has an IP allow list enabled, and your IP address is not permitted to access this resource.'
     details: null
 ---
-{"id":505089081,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC6mWEs4eGww5","tag_name":"v0.6.0","target_commitish":"master","name":"v0.6.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T08:05:48Z","updated_at":"2026-12-31T08:30:03Z","published_at":"2026-12-31T08:17:22Z","assets":[{"id":976828253,"node_id":"RA_kwDOC6mWEs46OTdd","name":"silicon-v0.6.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4707538,"digest":"sha256:160004eb6b13764ef1f19e62d97e7987ebf9cdb0d47151f417fbb1b6a720dd30","download_count":9,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976828258,"node_id":"RA_kwDOC6mWEs46OTdi","name":"silicon-v0.6.0-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5179224,"digest":"sha256:274de6e99c3eff6dc15157d0e3f083ebd07fd99b574f9e89e018ba9f105fd06c","download_count":8,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:20Z"},{"id":976881757,"node_id":"RA_kwDOC6mWEs46Oghd","name":"silicon-v0.6.0-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"Aloxaf","id":17017672,"node_id":"MDQ6VXNlcjE3MDE3Njcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5232698,"digest":"sha256:078ec325d48894edb438c6a54ff34969ae1f614dbcea5eec07bd7c78087dfa8c","download_count":7,"created_at":"2026-12-31T08:30:01Z","updated_at":"2026-12-31T08:30:03Z"},{"id":976828257,"node_id":"RA_kwDOC6mWEs46OTdh","name":"silicon-v0.6.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4975772,"digest":"sha256:a2d6809352e479130bf8ec49771aaa0f870888b36000f83e93f498d84b01d5e7","download_count":11,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:21Z"},{"id":976828256,"node_id":"RA_kwDOC6mWEs46OTdg","name":"silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4432147,"digest":"sha256:ddba04b5ad80a74c80b9dcadb813dc2799749dbb53712f3863097cba2b8de8e3","download_count":52,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976828261,"node_id":"RA_kwDOC6mWEs46OTdl","name":"silicon-v0.6.0-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5359798,"digest":"sha256:5b2af7de53e62f2c90c5896cf234b55067bdec80d8fe54e4adde7ea08f776d85","download_count":18,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976873638,"node_id":"RA_kwDOC6mWEs46Oeim","name":"silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"Aloxaf","id":17017672,"node_id":"MDQ6VXNlcjE3MDE3Njcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5554274,"digest":"sha256:fbc28cb02c69b67d72391ce26815e9d76eb4502d7b923e7b160e6d38cbe01a93","download_count":16,"created_at":"2026-12-31T08:28:04Z","updated_at":"2026-12-31T08:28:07Z"}],"body":"You can now render part of a file and keep the original line numbers. Try this\nfrom the Silicon repository to capture just the `match` expression in the\nfactorial example.\n\n```sh\nsilicon example/example.rs --select-lines 2-5 --trim-indent --highlight-lines 4 -o snippet.png\n```\n\nSilicon removes the indentation shared by the selected lines. It reads the\npreceding lines too, so it knows if your snippet starts inside a comment or\nstring. To start numbering at 1, add `--line-offset 1`. The highlight still\nlands on line 4 of the source file. ([#291](https://github.com/Aloxaf/silicon/pull/291))\n\n### Added\n\n- `--wrap-width 80` wraps long lines at 80 columns. Wrapping is off by default.\n  Use `--wrap-width 0` to disable it for one command. ([#290](https://github.com/Aloxaf/silicon/pull/290))\n- `--gradient '#c4e0ff, #ccb8ff' --gradient-angle 90` draws a top-to-bottom\n  gradient. If your config sets `--background` or `--background-image`, remove\n  that option first. ([#270](https://github.com/Aloxaf/silicon/pull/270), [#293](https://github.com/Aloxaf/silicon/pull/293))\n- `--code-pad-right` sets the space between the code and the right edge of the\n  window. ([#245](https://github.com/Aloxaf/silicon/pull/245))\n\n### Changed\n\n- Silicon now uses cosmic-text and Swash. You no longer need HarfBuzz to\n  build it. Ligatures can span syntax tokens, and fonts with COLRv1 glyphs\n  can display emoji in color. Text spacing and image dimensions may change. ([#287](https://github.com/Aloxaf/silicon/pull/287))\n- Command-line values override the same option in your config. You can keep\n  a default theme there and pick another one for a single image. ([#286](https://github.com/Aloxaf/silicon/pull/286))\n- If Silicon can't detect the language, it renders plain text. Use `-l plain`\n  to skip detection. ([#288](https://github.com/Aloxaf/silicon/pull/288))\n- `--build-cache` loads syntaxes and themes from the config directory, then\n  the working directory. Local definitions take precedence. ([#289](https://github.com/Aloxaf/silicon/pull/289))\n\n### Fixed\n\n- On Linux, `--to-clipboard` now reports an error if `wl-copy` or `xclip`\n  exits unsuccessfully.\n- Silicon skips missing fonts when another family in the list is available.\n  Invalid font sizes now produce an error. ([#285](https://github.com/Aloxaf/silicon/pull/285))\n- Piping `--list-fonts` into `head` no longer causes a broken pipe panic.\n  Silicon also skips font names that contain a null byte. ([#285](https://github.com/Aloxaf/silicon/pull/285), [#292](https://github.com/Aloxaf/silicon/pull/292))\n- The built-in `ansi`, `base16` and `base16-256` themes now render their\n  terminal colors. ([#284](https://github.com/Aloxaf/silicon/pull/284))\n- Shadow blur now works on images narrower than the blur radius. ([#280](https://github.com/Aloxaf/silicon/pull/280))\n\n### Breaking changes for Rust users\n\n- Remove the `harfbuzz` feature from your dependencies. The defaults are now\n  `bin` and `colrv1`. For a library-only build, set `default-features = false`\n  and enable `colrv1` if you need it.\n- Drop the type parameter from `ImageFormatterBuilder`. You can still pass\n  your font list to `.font(...)`.\n- `ImageFormatter::format` now returns `image::RgbaImage` (image 0.25).\n  `ShadowAdder::apply_to` takes `&RgbaImage` and returns `RgbaImage`.\n- The `hb_wrapper` module, `ImageFont` and `font::FontStyle` are gone.\n  Use `FontCollection::families()` to list fonts.\n- If you match on `FontError`, the variants are now `EmptyList`, `NoUsableFonts`\n  and `InvalidSize`. Exhaustive matches on `Background` need a `Gradient` arm.\n\nThis release includes the changes from [v0.5.3](https://github.com/Aloxaf/silicon/releases/tag/v0.5.3),\nwhich was only available on GitHub.\n\n[Full diff since 0.5.2](https://github.com/Aloxaf/silicon/compare/v0.5.2...v0.6.0) · [Earlier releases](https://github.com/Aloxaf/silicon/releases)\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0}}
+{"id":505089081,"author":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOC6mWEs4eGww5","tag_name":"v0.6.0","target_commitish":"master","name":"v0.6.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-31T08:05:48Z","updated_at":"2026-12-31T08:30:03Z","published_at":"2026-12-31T08:17:22Z","assets":[{"id":976828253,"node_id":"RA_kwDOC6mWEs46OTdd","name":"silicon-v0.6.0-aarch64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4707538,"digest":"sha256:160004eb6b13764ef1f19e62d97e7987ebf9cdb0d47151f417fbb1b6a720dd30","download_count":12,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976828258,"node_id":"RA_kwDOC6mWEs46OTdi","name":"silicon-v0.6.0-aarch64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5179224,"digest":"sha256:274de6e99c3eff6dc15157d0e3f083ebd07fd99b574f9e89e018ba9f105fd06c","download_count":9,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:20Z"},{"id":976881757,"node_id":"RA_kwDOC6mWEs46Oghd","name":"silicon-v0.6.0-aarch64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"Aloxaf","id":17017672,"node_id":"MDQ6VXNlcjE3MDE3Njcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5232698,"digest":"sha256:078ec325d48894edb438c6a54ff34969ae1f614dbcea5eec07bd7c78087dfa8c","download_count":7,"created_at":"2026-12-31T08:30:01Z","updated_at":"2026-12-31T08:30:03Z"},{"id":976828257,"node_id":"RA_kwDOC6mWEs46OTdh","name":"silicon-v0.6.0-x86_64-apple-darwin.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4975772,"digest":"sha256:a2d6809352e479130bf8ec49771aaa0f870888b36000f83e93f498d84b01d5e7","download_count":13,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:21Z"},{"id":976828256,"node_id":"RA_kwDOC6mWEs46OTdg","name":"silicon-v0.6.0-x86_64-pc-windows-msvc.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":4432147,"digest":"sha256:ddba04b5ad80a74c80b9dcadb813dc2799749dbb53712f3863097cba2b8de8e3","download_count":76,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976828261,"node_id":"RA_kwDOC6mWEs46OTdl","name":"silicon-v0.6.0-x86_64-unknown-linux-gnu.tar.gz","label":"","uploader":{"login":"github-actions[bot]","id":41898282,"node_id":"MDM6Qm90NDE4OTgyODI=","gravatar_id":"","type":"Bot","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":5359798,"digest":"sha256:5b2af7de53e62f2c90c5896cf234b55067bdec80d8fe54e4adde7ea08f776d85","download_count":21,"created_at":"2026-12-31T08:17:13Z","updated_at":"2026-12-31T08:17:14Z"},{"id":976873638,"node_id":"RA_kwDOC6mWEs46Oeim","name":"silicon-v0.6.0-x86_64-unknown-linux-musl.tar.gz","label":"","uploader":{"login":"Aloxaf","id":17017672,"node_id":"MDQ6VXNlcjE3MDE3Njcy","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":5554274,"digest":"sha256:fbc28cb02c69b67d72391ce26815e9d76eb4502d7b923e7b160e6d38cbe01a93","download_count":19,"created_at":"2026-12-31T08:28:04Z","updated_at":"2026-12-31T08:28:07Z"}],"body":"You can now render part of a file and keep the original line numbers. Try this\nfrom the Silicon repository to capture just the `match` expression in the\nfactorial example.\n\n```sh\nsilicon example/example.rs --select-lines 2-5 --trim-indent --highlight-lines 4 -o snippet.png\n```\n\nSilicon removes the indentation shared by the selected lines. It reads the\npreceding lines too, so it knows if your snippet starts inside a comment or\nstring. To start numbering at 1, add `--line-offset 1`. The highlight still\nlands on line 4 of the source file. ([#291](https://github.com/Aloxaf/silicon/pull/291))\n\n### Added\n\n- `--wrap-width 80` wraps long lines at 80 columns. Wrapping is off by default.\n  Use `--wrap-width 0` to disable it for one command. ([#290](https://github.com/Aloxaf/silicon/pull/290))\n- `--gradient '#c4e0ff, #ccb8ff' --gradient-angle 90` draws a top-to-bottom\n  gradient. If your config sets `--background` or `--background-image`, remove\n  that option first. ([#270](https://github.com/Aloxaf/silicon/pull/270), [#293](https://github.com/Aloxaf/silicon/pull/293))\n- `--code-pad-right` sets the space between the code and the right edge of the\n  window. ([#245](https://github.com/Aloxaf/silicon/pull/245))\n\n### Changed\n\n- Silicon now uses cosmic-text and Swash. You no longer need HarfBuzz to\n  build it. Ligatures can span syntax tokens, and fonts with COLRv1 glyphs\n  can display emoji in color. Text spacing and image dimensions may change. ([#287](https://github.com/Aloxaf/silicon/pull/287))\n- Command-line values override the same option in your config. You can keep\n  a default theme there and pick another one for a single image. ([#286](https://github.com/Aloxaf/silicon/pull/286))\n- If Silicon can't detect the language, it renders plain text. Use `-l plain`\n  to skip detection. ([#288](https://github.com/Aloxaf/silicon/pull/288))\n- `--build-cache` loads syntaxes and themes from the config directory, then\n  the working directory. Local definitions take precedence. ([#289](https://github.com/Aloxaf/silicon/pull/289))\n\n### Fixed\n\n- On Linux, `--to-clipboard` now reports an error if `wl-copy` or `xclip`\n  exits unsuccessfully.\n- Silicon skips missing fonts when another family in the list is available.\n  Invalid font sizes now produce an error. ([#285](https://github.com/Aloxaf/silicon/pull/285))\n- Piping `--list-fonts` into `head` no longer causes a broken pipe panic.\n  Silicon also skips font names that contain a null byte. ([#285](https://github.com/Aloxaf/silicon/pull/285), [#292](https://github.com/Aloxaf/silicon/pull/292))\n- The built-in `ansi`, `base16` and `base16-256` themes now render their\n  terminal colors. ([#284](https://github.com/Aloxaf/silicon/pull/284))\n- Shadow blur now works on images narrower than the blur radius. ([#280](https://github.com/Aloxaf/silicon/pull/280))\n\n### Breaking changes for Rust users\n\n- Remove the `harfbuzz` feature from your dependencies. The defaults are now\n  `bin` and `colrv1`. For a library-only build, set `default-features = false`\n  and enable `colrv1` if you need it.\n- Drop the type parameter from `ImageFormatterBuilder`. You can still pass\n  your font list to `.font(...)`.\n- `ImageFormatter::format` now returns `image::RgbaImage` (image 0.25).\n  `ShadowAdder::apply_to` takes `&RgbaImage` and returns `RgbaImage`.\n- The `hb_wrapper` module, `ImageFont` and `font::FontStyle` are gone.\n  Use `FontCollection::families()` to list fonts.\n- If you match on `FontError`, the variants are now `EmptyList`, `NoUsableFonts`\n  and `InvalidSize`. Exhaustive matches on `Background` need a `Gradient` arm.\n\nThis release includes the changes from [v0.5.3](https://github.com/Aloxaf/silicon/releases/tag/v0.5.3),\nwhich was only available on GitHub.\n\n[Full diff since 0.5.2](https://github.com/Aloxaf/silicon/compare/v0.5.2...v0.6.0) · [Earlier releases](https://github.com/Aloxaf/silicon/releases)\n","reactions":{"total_count":1,"+1":0,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":1,"rocket":0,"eyes":0}}
